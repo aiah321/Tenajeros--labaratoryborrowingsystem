@@ -1,0 +1,73 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+#root {
+  max-width: 4280px;
+  margin: 0 auto;
+  padding: 0rem;
+  text-align: center;
+}
+html,body{
+  height: 100%;
+  margin: 0;
+
+}
+.App{
+  text-align: center;
+}
+
+.navbar {
+  background-color: #020b14;
+  padding: 0.8rem 1.5rem;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* /* Brand name style  */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #00b4d8 !important;
+}
+
+
+.nav-link:hover {
+  color: #00b4d8 !important;
+  transform: translateY(-2px);
+}
+
+.navbar-toggler-icon {
+  background-color: #00b4d8;
+  border-radius: 4px;
+}
+
+.App-content{
+  align-items: center;
+  justify-content: center;
+  flex-wrap: 1;
+  -ms-flex-align: center;
+
+}
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+
+
+.read-the-docs {
+  color: #888;
+}
